@@ -3,4 +3,5 @@
 *.mmp
 *.ass
 examples/espeak-data/
+examples/espeak-ng-data/
 examples/cache/
