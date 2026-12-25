@@ -8,7 +8,10 @@ that package pins, so every clone it makes is the same engine; the
 top-level ``Makefile`` is the one it runs. The fixes made here for newer Perl
 and for finding espeak's data are offered to the original,
 `divVerent/ecantorix <https://github.com/divVerent/ecantorix>`_, in
-`pull request 11 <https://github.com/divVerent/ecantorix/pull/11>`_.
+`pull request 11 <https://github.com/divVerent/ecantorix/pull/11>`_. Since
+``music-3`` the notes a syllable is held over are in tune too, and the voices
+that need a copy of espeak's data work with espeak-ng, which that pull request
+does not have.
 
 ::
 
