@@ -10,8 +10,10 @@ and for finding espeak's data are offered to the original,
 `divVerent/ecantorix <https://github.com/divVerent/ecantorix>`_, in
 `pull request 11 <https://github.com/divVerent/ecantorix/pull/11>`_. Since
 ``music-3`` the notes a syllable is held over are in tune too, and the voices
-that need a copy of espeak's data work with espeak-ng, which that pull request
-does not have.
+that need a copy of espeak's data work with espeak-ng; and since ``music-4``
+the labels abc2midi writes at the head of a track, such as "note track", are
+not sung in place of the words of a short line. That pull request does not have
+these.
 
 ::
 
